@@ -1,9 +1,9 @@
 {
   "name": "Miscift Typing",
-  "status": "release candidate",
+  "status": "released",
   "repository": "https://github.com/micianaron/type-miscift-public",
-  "release": null,
+  "release": "v1.0.0",
   "benchmarks": "benchmarks/README.md",
   "releases": "https://github.com/micianaron/type-miscift-public/releases",
-  "version": "1.0.0-rc.1"
+  "version": "1.0.0"
 }
