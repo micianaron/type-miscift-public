@@ -23,6 +23,15 @@ Miscift team · https://type.miscift.com/about
 - [Tous les outils](https://type.miscift.com/tools-fr)
 - [Todas as ferramentas](https://type.miscift.com/tools-pt)
 - [Alle Werkzeuge](https://type.miscift.com/tools-de)
+- [Tutti gli strumenti](https://type.miscift.com/tools-it)
+- [全部工具](https://type.miscift.com/tools-zh)
+- [सभी टूल](https://type.miscift.com/tools-hi)
+- [すべてのツール](https://type.miscift.com/tools-ja)
+- [كل الأدوات](https://type.miscift.com/tools-ar)
+- [Semua alat](https://type.miscift.com/tools-id)
+- [Все инструменты](https://type.miscift.com/tools-ru)
+- [Zana zote](https://type.miscift.com/tools-sw)
+- [Tüm araçlar](https://type.miscift.com/tools-tr)
 - [Who makes Miscift Typing](https://type.miscift.com/about)
 - [Running a typing session](https://type.miscift.com/docs)
 - [How a typing score is calculated](https://type.miscift.com/info)
@@ -40,9 +49,9 @@ Miscift team · https://type.miscift.com/about
 - [Reviewing Miscift Typing](https://type.miscift.com/review-guidelines)
 - [Miscift Typing guides](https://type.miscift.com/guides)
 - [Short bursts and sustained practice](https://type.miscift.com/comparisons)
+- [Turn a typo into a practice drill](https://type.miscift.com/video-turn-a-typo-into-a-practice-drill)
 - [Miscift Typing benchmarks](https://type.miscift.com/benchmarks)
 - [Countries and languages](https://type.miscift.com/countries)
-- [Turn a typo into a practice drill](https://type.miscift.com/video-turn-a-typo-into-a-practice-drill)
 - [Miscift Typing media library](https://type.miscift.com/media-library)
 
 ## How a typing score is calculated
@@ -55,7 +64,7 @@ Timed practice Choose a duration and category. The clock starts with the first a
 
 ## Countries and languages
 
-Directory languages English Español Français Português Deutsch Workspace and guides · English. No country selection required.
+Languages English Español Français Português Deutsch Italiano 简体中文 हिन्दी 日本語 العربية Bahasa Indonesia Русский Kiswahili Türkçe Language The language applies to this page and follows you across the site. Translations are generated locally during publication. Examples and original media can contain English.
 
 ## Miscift Typing guides
 

@@ -3,8 +3,8 @@ const $ = (id) => document.getElementById(id),
   all = (q) => [...document.querySelectorAll(q)],
   val = (id) => $(id).value,
   num = (id) => Number(val(id)),
-  on = (id, f) => $(id).addEventListener("click", f),
-  put = (id, v) => ($(id).textContent = v);
+  on = (id, f) => $(id)?.addEventListener("click", f),
+  put = (id, v) => $(id) && ($(id).textContent = v);
 const clock = (s) =>
   Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
 function download(name, data, type = "text/plain;charset=utf-8") {
@@ -31,24 +31,8 @@ function notice(s) {
   document.body.append(t);
   setTimeout(() => t.remove(), 3200);
 }
-function tabs(cb = () => {}) {
-  all("[data-tab]").forEach(
-    (b) =>
-      (b.onclick = () => {
-        all("[data-tab]").forEach((x) =>
-          x.setAttribute("aria-pressed", x === b),
-        );
-        all("[data-panel]").forEach(
-          (x) =>
-            (x.hidden = !x.dataset.panel.split(" ").includes(b.dataset.tab)),
-        );
-        cb(b.dataset.tab);
-      }),
-  );
-  all("[data-tab]")[0].click();
-}
 function read(id, fn) {
-  $(id).onchange = async () => {
+  if ($(id)) $(id).onchange = async () => {
     let f = $(id).files[0];
     if (!f) return;
     $(id).value = "";
@@ -61,6 +45,7 @@ function read(id, fn) {
     }
   };
 }
+const [task,variantId] = $("tool").dataset.route.split(":");
 const bank = [
   [
     "The first train left before the bakery opened. At the bend in the river, a thin cloud of flour rose from the window and drifted over the empty street. Two cyclists stopped to watch the morning light move across the station roof.",
@@ -116,31 +101,12 @@ let base,
   points;
 try {
   historyRows = JSON.parse(localStorage.getItem("typing-history") || "[]");
-  $("store").checked = localStorage.getItem("typing-save") === "1";
+  if($("store"))$("store").checked = localStorage.getItem("typing-save") === "1";
 } catch {}
-function historyView() {
-  const group = historyRows.filter(
-    (r) =>
-      r[1] === val("passage") &&
-      r[2] === val("layout") &&
-      r[3] === val("duration") &&
-      !r[6],
-  );
-  put(
-    "best",
-    group.length
-      ? "Best for " +
-          val("passage") +
-          " · " +
-          val("layout") +
-          " · " +
-          (num("duration") || "full passage") +
-          (num("duration") ? " seconds" : "") +
-          " — " +
-          Math.max(...group.map((r) => r[4])) +
-          " WPM"
-      : "No completed scores saved for this setup.",
-  );
+function historyView(){
+ if(!$("scores"))return;
+ const completed=historyRows.filter(r=>!r[6] && r.slice(1,4).join("|")===historyRows[0].slice(1,4).join("|"));
+ put("best",completed.length?Math.max(...completed.map(r=>Number(r[4])))+" WPM · "+completed.length+" complete":"No completed scores saved.");
   const t = $("scores");
   t.replaceChildren();
   for (let row of [
@@ -154,12 +120,12 @@ function historyView() {
 function save() {
   try {
     localStorage.setItem("typing-history", JSON.stringify(historyRows));
-    localStorage.setItem("typing-save", $("store").checked ? "1" : "0");
+    if($("store"))localStorage.setItem("typing-save", $("store").checked ? "1" : "0");
   } catch {
     notice("Local score storage unavailable.");
   }
 }
-$("store").onchange = save;
+if($("store"))$("store").onchange = save;
 on("wipe", () => {
   historyRows = [];
   save();
@@ -214,6 +180,7 @@ function draw() {
 }
 function reset() {
   clearInterval(timer);
+  for(const b of all("[data-seconds]")) b.setAttribute("aria-pressed",String(b.dataset.seconds===duration.value));
   lock(false);
   $("new").disabled = [3, 5, 6, 7, 8].includes(pass.selectedIndex);
   ended = false;
@@ -333,7 +300,7 @@ function handle() {
   score();
   if (!num("duration") && typed.length === tokens.length) finish(false);
 }
-input.onbeforeinput = (e) => {
+if(input)input.onbeforeinput = (e) => {
   if (
     !e.isComposing &&
     (input.selectionStart !== input.value.length ||
@@ -345,11 +312,11 @@ input.onbeforeinput = (e) => {
   )
     e.preventDefault();
 };
-input.oninput = (e) => {
+if(input)input.oninput = (e) => {
   if (!e.isComposing) handle();
 };
-input.oncompositionend = handle;
-input.onpaste = input.ondrop = (e) => e.preventDefault();
+if(input)input.oncompositionend = handle;
+if(input)input.onpaste = input.ondrop = (e) => e.preventDefault();
 on("finish", () => finish(true));
 on("reset", () => {
   reset();
@@ -372,7 +339,7 @@ function special(i, s) {
   pass.options[i].disabled = false;
   pass.selectedIndex = i;
   duration.value = "0";
-  document.querySelector("[data-tab=test]").click();
+  input.closest("[data-panel]").hidden=false;
   reset();
   input.focus();
 }
@@ -383,13 +350,17 @@ read("file", (s) => {
   if (s.length > 5000) return notice("Choose up to 5,000 characters.");
   $("custom").value = s;
 });
-pass.onchange = duration.onchange = $("layout").onchange = reset;
-tabs((t) => {
-  if (t === "history") historyView();
-  else if (t === "test" && tokens) draw();
-});
-reset();
 
+if(task==="history"){historyView()}else{
+ pass.onchange = duration.onchange = $("layout").onchange = reset;
+ for (const b of all("[data-seconds]")) {
+  b.onclick=()=>{duration.value=b.dataset.seconds; reset()};
+ }
+ if(task==="test"){
+  if(variantId.startsWith("n"))pass.selectedIndex=Number(variantId.slice(1));
+  else duration.value=variantId;
+ }
+ reset();
 on("focus", () => {
   let active = document.body.classList.toggle("focused");
   put("focus", active ? "Exit focus" : "Focus view");
@@ -399,3 +370,4 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && document.body.classList.contains("focused"))
     $("focus").click();
 });
+}

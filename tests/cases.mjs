@@ -114,7 +114,7 @@ try {
             ["51.5", "-0.12"],
           ][i];
           assert.equal(
-            await p.locator("#kind").evaluate((x) => x.selectedIndex),
+            Number((await p.getAttribute("#tool", "data-route")).split(":")[1]),
             i,
           );
           for (let [j, v] of inputs.entries())

@@ -62,7 +62,7 @@ try {
       for (let i = 1; i < 9; i++) {
         await go(i);
         assert.equal(
-          await p.locator("#kind").evaluate((x) => x.selectedIndex),
+          Number((await p.getAttribute("#tool", "data-route")).split(":")[1]),
           i,
         );
       }

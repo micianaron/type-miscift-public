@@ -1,6 +1,6 @@
 # Miscift Typing · browser checks
 
-Chromium 150 on Linux. The local build includes 38 static HTML documents, including the missing-page template, and 8 dedicated tools. The test visited every page at 360 and 1320 CSS pixels. It checked horizontal overflow, one primary heading, failed requests and uncaught errors. Menu navigation, search, category filtering and theme persistence were exercised separately.
+Chromium 150 on Linux. The local build includes 47 static HTML documents, including the missing-page template, and 8 dedicated tools. The test visited every page at 360 and 1320 CSS pixels. It checked horizontal overflow, one primary heading, failed requests and uncaught errors. Menu navigation, search, category filtering and theme persistence were exercised separately.
 
 An eight-attempt test with one corrected mistake scored 87.5% accuracy and isolated the missed word. A 15-second replay of ten correct characters returned 8 WPM. Clearing history passed.
 
