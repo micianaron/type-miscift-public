@@ -1,0 +1,2 @@
+Overpass and Lato typefaces · SIL Open Font License. See assets/overpass-license.txt and assets/Lato-LICENSE.txt.
+Font Awesome Free 6.5.1 SVG icons by Fonticons, Inc. https://fontawesome.com/ under CC BY 4.0. Icons inlined with custom sizing and colour. See assets/fa-license.txt.

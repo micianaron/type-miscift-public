@@ -1,8 +1,5 @@
-# Typing roadmap
+# Miscift Typing verification priorities
 
-1. Prototype timed typing tests and local practice history using browser APIs.
-2. Test a complete task on phones and desktops with keyboard and touch controls.
-3. Replay timed input samples and verify accuracy, corrections and words per minute.
-4. Publish reproducible results and a versioned release after review.
+Verify mobile keyboards and composition input on real devices. The keyboard selector labels results and never changes the system keyboard.
 
-There is no announced launch date.
+[See measured checks](benchmarks/README.md).

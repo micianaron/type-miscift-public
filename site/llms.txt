@@ -1,0 +1,46 @@
+# Miscift Typing
+
+Test your typing speed, check accuracy and practise the words you missed.
+
+Fast typing can hide a small, repeated mistake. Typing pairs a timed score with the characters and words that caused difficulty. The second run can focus on those words instead of repeating a paragraph that has already become easy.
+
+Typing is measured only in the practice field. Optional history stores up to 100 results locally. Custom passages, review drills and raw keystrokes stay out of saved scores.
+
+Built by Mic Ian Aron.
+
+- [Speed tests tools](https://type.miscift.com/speed-tests)
+- [Practice tools](https://type.miscift.com/practice)
+- [Typing speed test](https://type.miscift.com/typing-speed-test)
+- [15 second typing test](https://type.miscift.com/15-second-typing-test)
+- [30 second typing test](https://type.miscift.com/30-second-typing-test)
+- [Three minute typing test](https://type.miscift.com/three-minute-typing-test)
+- [Custom typing passage](https://type.miscift.com/custom-typing-passage)
+- [Number typing practice](https://type.miscift.com/number-typing-practice)
+- [Home row practice](https://type.miscift.com/home-row-practice)
+- [Typing history](https://type.miscift.com/typing-history)
+- [All tools](https://type.miscift.com/tools)
+- [Todas las herramientas](https://type.miscift.com/tools-es)
+- [Tous les outils](https://type.miscift.com/tools-fr)
+- [Todas as ferramentas](https://type.miscift.com/tools-pt)
+- [Alle Werkzeuge](https://type.miscift.com/tools-de)
+- [About Miscift Typing](https://type.miscift.com/about)
+- [Miscift Typing documentation](https://type.miscift.com/docs)
+- [Miscift Typing guides](https://type.miscift.com/guides)
+- [Miscift Typing knowledge base](https://type.miscift.com/info)
+- [Privacy policy](https://type.miscift.com/privacy)
+- [Terms of service](https://type.miscift.com/terms)
+- [License and attribution](https://type.miscift.com/license)
+- [Contact Miscift Typing](https://type.miscift.com/contact)
+- [Project status](https://type.miscift.com/status)
+- [Help and support](https://type.miscift.com/support)
+- [Security and compliance](https://type.miscift.com/security-and-compliance)
+- [Legal information](https://type.miscift.com/legal)
+- [Project principles](https://type.miscift.com/manifesto)
+- [Review guidelines](https://type.miscift.com/review-guidelines)
+- [Support Miscift Typing](https://type.miscift.com/donate)
+- [Donation terms](https://type.miscift.com/donation-terms)
+- [Short bursts and sustained practice](https://type.miscift.com/comparisons)
+- [Miscift Typing benchmarks](https://type.miscift.com/benchmarks)
+- [Countries and languages](https://type.miscift.com/countries)
+- [Turn a typo into a practice drill](https://type.miscift.com/video-turn-a-typo-into-a-practice-drill)
+- [Miscift Typing media library](https://type.miscift.com/media-library)
