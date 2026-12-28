@@ -1,9 +1,13 @@
 {
   "name": "Miscift Typing",
-  "status": "released",
+  "status": "live",
   "repository": "https://github.com/micianaron/type-miscift-public",
   "release": "v1.0.0",
   "benchmarks": "benchmarks/README.md",
   "releases": "https://github.com/micianaron/type-miscift-public/releases",
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "website": "https://type.miscift.com/",
+  "tools": 8,
+  "guides": "https://type.miscift.com/guides",
+  "results": "https://type.miscift.com/benchmarks"
 }
