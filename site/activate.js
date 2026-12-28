@@ -4,7 +4,11 @@
  const setSelect=(id,i)=>{const el=document.getElementById(id);el.selectedIndex=Number(i);el.dispatchEvent(new Event('input',{bubbles:true}));el.dispatchEvent(new Event('change',{bubbles:true}))};
  if(!location.hash.includes('mode=')){
  activate(mode);
- if(mode==='percent')setSelect('method',opt);
+ if(mode==='percent'){
+ const [a,b]=[[15,240],[18,24],[80,100],[40,25],[90,20],[120,20],[48,20],[80,100]][Number(opt)];
+ document.getElementById('a').value=a;document.getElementById('b').value=b;
+ setSelect('method',opt);
+ }
  if(mode==='single'&&opt!=='0')setSelect('kind',opt);
  if(mode==='test'){if(opt.startsWith('n'))setSelect('passage',opt.slice(1));else{document.querySelector('#duration').value=opt;document.querySelector('#duration').dispatchEvent(new Event('change'))}}
  if(mode==='count'&&['phrase','lengths'].includes(opt))document.getElementById(opt).closest('details').open=true;

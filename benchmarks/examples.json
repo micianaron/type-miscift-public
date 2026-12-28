@@ -1,0 +1,34 @@
+{
+  "typing-speed-test": [
+    "Ten correct keystrokes, finish early at 60 s setting",
+    "100.0%"
+  ],
+  "15-second-typing-test": [
+    "Ten correct characters in the full 15 seconds",
+    "8"
+  ],
+  "30-second-typing-test": [
+    "Ten correct keystrokes, finish early at 30 s setting",
+    "100.0%"
+  ],
+  "three-minute-typing-test": [
+    "Ten correct keystrokes, finish early at 180 s setting",
+    "100.0%"
+  ],
+  "custom-typing-passage": [
+    "cat dog, one corrected mistake",
+    "87.5%"
+  ],
+  "number-typing-practice": [
+    "First four characters of \u201c18 2\u2026\u201d",
+    "0"
+  ],
+  "home-row-practice": [
+    "First four characters of \u201cas s\u2026\u201d",
+    "0"
+  ],
+  "typing-history": [
+    "One interrupted story run with saving on",
+    "Early"
+  ]
+}

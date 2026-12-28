@@ -94,7 +94,7 @@ table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:10px;bor
 .site-copy .table-wrap{overflow:auto}
 .site-copy table{width:100%;border-collapse:collapse} .site-copy th,.site-copy td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}
 .locale-row{display:flex;flex-wrap:wrap;gap:15px;margin:15px 0}
-@media(max-width:800px){.site-copy{padding:20px 18px}.site-copy section{padding:16px 0}.hero.document{padding:32px 18px 8px}header .header-inner{gap:6px;padding:0}header .mobile-menu-btn{margin-left:auto}.home .universal-drop{padding:24px 12px}#choose-files{font-size:18px;padding:15px 20px}}
+@media(max-width:800px){.site-copy{padding:20px 18px}.site-copy section{padding:16px 0}.hero.document{padding:32px 18px 8px}header .header-inner{gap:6px;padding:0}header .mobile-menu-btn{margin-left:auto}.home .universal-drop{padding:34px 12px}#choose-files{font-size:18px;padding:15px 20px}}
 @media print{header,footer,.hero,.breadcrumb-nav,.site-copy,.support-strip,.task-switch,.tools-note,.skip,body canvas.page-art{display:none!important}#tool{border:none;box-shadow:none}#tool,body{color:#111;background:white}}
 header .header-inner .theme-toggle{position:absolute;right:62px}
 header .nav-links{margin-left:0}
@@ -120,3 +120,10 @@ header .mega-menu-tools a{white-space:normal}
 @media(max-width:740px){.site-copy table{font-size:14px}.site-copy td{padding:6px}}
 .support-strip a{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:460px){.site-copy th,.site-copy td{min-width:115px}#tool .bar button{padding:8px}.site-tools{padding-inline:10px}}
+.site-copy .roster{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:1.2rem}
+.site-copy .roster h3,.site-copy .roster p{margin:0;line-height:1.55}
+.site-copy .roster p{font-size:.94rem}
+.site-copy td,.site-copy li,.site-copy a{overflow-wrap:anywhere}
+.site-copy .jump-links{line-height:2}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+body.home footer{padding:24px}
