@@ -17,11 +17,12 @@ document.addEventListener('DOMContentLoaded',()=>{const basePath='',localized=n=
     }
     trigger.onclick = () => showSearch(search.hidden);
     field.oninput = () => {
+        const taskLookup={"typing-speed-test.html":["measure typing speed in one minute","WPM test","keyboard speed","check accuracy during a timed run","typing accuracy","error rate","check words per minute after practice","typing benchmark","speed score","identify words missed in a speed test","typing mistakes","keyboard accuracy"],"15-second-typing-test.html":["warm up with a fifteen second sprint","15 second WPM","quick typing","run a 15 second keyboard check","short WPM test","speed burst"],"30-second-typing-test.html":["measure speed over half a minute","30 second test","short typing drill","repeat a 30 second speed drill","half minute WPM","paced typing"],"three-minute-typing-test.html":["test endurance for three minutes","180 second test","typing stamina","measure accuracy on a longer passage","three minute typing","sustained focus"],"custom-typing-passage.html":["practise typing my own paragraph","custom text test","passage rehearsal","rehearse a difficult vocabulary list","custom word practice","spelling drills","use a pasted excerpt for a typing test","paste text practice","transcription","practise a paragraph from class","personal typing test","typing lesson"],"number-typing-practice.html":["practise typing strings of digits","number typing test","numeric entry","work on repeated number mistakes","digit practice","data entry"],"home-row-practice.html":["practise the ASDF and JKL keys","home row drill","touch typing","learn the middle row of the keyboard","beginner typing","finger placement"],"typing-history.html":["review scores from earlier attempts","typing history","progress tracking","compare recent typing results","previous WPM scores","practice log"]};
         const compact = text => text.normalize('NFD').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
-        const query = compact(field.value);
+        const query = compact(field.value.trim().replace(/^(?:how do i|which browser tool can i use to)\s+/i,''));
         matches.replaceChildren();
         if (!query) return;
- const tools=misciftTools.filter(t=>[t.name,localized(t.name)].some(n=>compact(n).includes(query)));
+ const tools=misciftTools.filter(t=>[t.name,localized(t.name),...(taskLookup[t.path]||[])].some(n=>compact(n).includes(query)));
          for (const tool of tools) {
             const link = document.createElement('a');
             link.href = basePath + tool.path;
